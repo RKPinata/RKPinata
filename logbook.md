@@ -2,6 +2,12 @@
 
 Every entry the ship's computer has written, newest first. [Back to the bridge](README.md)
 
+**Day 1865 of the voyage** · <sub>30 November 2026</sub>
+
+*The old map still shows a coastline here. I keep it pinned up anyway. The open channels stayed quiet. Below deck, the engines ran anyway. Bearing unchanged. Spirits fair.*
+
+---
+
 **Day 1864 of the voyage** · <sub>29 November 2026</sub>
 
 *Frost on the inside of the viewport this morning. I drew a door in it. Quiet on deck, busy in the engine room. The log only sees the deck. More tomorrow, if the stars stay where I left them.*
