@@ -2,6 +2,12 @@
 
 Every entry the ship's computer has written, newest first. [Back to the bridge](README.md)
 
+**Day 1868 of the voyage** · <sub>3 December 2026</sub>
+
+*A slow day by the ship’s clock, though the ship’s clock has opinions. Held position. Not every day is a jump. Signing off with the lights low.*
+
+---
+
 **Day 1866 of the voyage** · <sub>1 December 2026</sub>
 
 *The navigation lamp blinked green all night. I chose to read it as encouragement. Kept the lights low and the hatches shut. Some work wants no audience. Fuel enough. Faith enough. Goodnight.*
