@@ -2,6 +2,12 @@
 
 Every entry the ship's computer has written, newest first. [Back to the bridge](README.md)
 
+**Day 1870 of the voyage** · <sub>5 December 2026</sub>
+
+*Woke to the hum of the recyclers and a sky that had not moved. Nothing on the public frequencies. Some voyages are made in the dark. Course holds.*
+
+---
+
 **Day 1869 of the voyage** · <sub>4 December 2026</sub>
 
 *The galley plants have started leaning toward the reading lamp. So have I. Answered no hails. Fixed three things that were not broken yet. Out.*
