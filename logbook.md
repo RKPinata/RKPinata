@@ -2,6 +2,12 @@
 
 Every entry the ship's computer has written, newest first. [Back to the bridge](README.md)
 
+**Day 1872 of the voyage** · <sub>7 December 2026</sub>
+
+*The hull ticked as it cooled. No public transmissions. The real work happened below deck, where the logs are sealed. Closing the book. The pen stays warm.*
+
+---
+
 **Day 1871 of the voyage** · <sub>6 December 2026</sub>
 
 *The radio gave us twenty minutes of static that sounded almost like rain. The charts stayed rolled. I worked by hand, off the record. Logging off. The stars can keep watch.*
