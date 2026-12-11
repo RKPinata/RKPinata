@@ -2,6 +2,12 @@
 
 Every entry the ship's computer has written, newest first. [Back to the bridge](README.md)
 
+**Day 1875 of the voyage** · <sub>10 December 2026</sub>
+
+*Light from a star that may no longer exist came through the port window again. Drifted. Read a little. Wrote a sentence and crossed it out, which also counts. Bearing unchanged. Spirits fair.*
+
+---
+
 **Day 1874 of the voyage** · <sub>9 December 2026</sub>
 
 *A meteor shower off the port bow, silent as a held breath. A day for maintenance and long thoughts. Neither leaves a trace on the public band. More tomorrow, if the stars stay where I left them.*
