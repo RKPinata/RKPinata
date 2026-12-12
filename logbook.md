@@ -2,6 +2,12 @@
 
 Every entry the ship's computer has written, newest first. [Back to the bridge](README.md)
 
+**Day 1876 of the voyage** · <sub>11 December 2026</sub>
+
+*Ran the diagnostics twice. Everything is fine, which is its own kind of suspicious. Quiet on deck, busy in the engine room. The log only sees the deck. Fuel enough. Faith enough. Goodnight.*
+
+---
+
 **Day 1875 of the voyage** · <sub>10 December 2026</sub>
 
 *Light from a star that may no longer exist came through the port window again. Drifted. Read a little. Wrote a sentence and crossed it out, which also counts. Bearing unchanged. Spirits fair.*
