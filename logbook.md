@@ -2,6 +2,12 @@
 
 Every entry the ship's computer has written, newest first. [Back to the bridge](README.md)
 
+**Day 1878 of the voyage** · <sub>13 December 2026</sub>
+
+*We crossed into the planet’s shadow and the cabin went blue for an hour. Kept the lights low and the hatches shut. Some work wants no audience. Signing off with the lights low.*
+
+---
+
 **Day 1877 of the voyage** · <sub>12 December 2026</sub>
 
 *The coffee ration held. Small mercies. The open channels stayed quiet. Below deck, the engines ran anyway. End of entry.*
