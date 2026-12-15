@@ -2,6 +2,12 @@
 
 Every entry the ship's computer has written, newest first. [Back to the bridge](README.md)
 
+**Day 1879 of the voyage** · <sub>14 December 2026</sub>
+
+*Nothing on the long-range scanners but the usual dust. No new stars marked. I counted the old ones instead, to make sure they were still there. Out.*
+
+---
+
 **Day 1878 of the voyage** · <sub>13 December 2026</sub>
 
 *We crossed into the planet’s shadow and the cabin went blue for an hour. Kept the lights low and the hatches shut. Some work wants no audience. Signing off with the lights low.*
