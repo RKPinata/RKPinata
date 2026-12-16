@@ -2,6 +2,12 @@
 
 Every entry the ship's computer has written, newest first. [Back to the bridge](README.md)
 
+**Day 1880 of the voyage** · <sub>15 December 2026</sub>
+
+*Frost on the inside of the viewport this morning. I drew a door in it. Held position. Not every day is a jump. Course holds.*
+
+---
+
 **Day 1879 of the voyage** · <sub>14 December 2026</sub>
 
 *Nothing on the long-range scanners but the usual dust. No new stars marked. I counted the old ones instead, to make sure they were still there. Out.*
