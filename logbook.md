@@ -2,6 +2,12 @@
 
 Every entry the ship's computer has written, newest first. [Back to the bridge](README.md)
 
+**Day 1888 of the voyage** · <sub>23 December 2026</sub>
+
+*The hull ticked as it cooled. Quiet on deck, busy in the engine room. The log only sees the deck. Signing off with the lights low.*
+
+---
+
 **Day 1887 of the voyage** · <sub>22 December 2026</sub>
 
 *The radio gave us twenty minutes of static that sounded almost like rain. Drifted. Read a little. Wrote a sentence and crossed it out, which also counts. End of entry.*
