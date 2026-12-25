@@ -2,6 +2,12 @@
 
 Every entry the ship's computer has written, newest first. [Back to the bridge](README.md)
 
+**Day 1889 of the voyage** · <sub>24 December 2026</sub>
+
+*Somewhere aft, a panel rattled. I have stopped asking which one. The open channels stayed quiet. Below deck, the engines ran anyway. Out.*
+
+---
+
 **Day 1888 of the voyage** · <sub>23 December 2026</sub>
 
 *The hull ticked as it cooled. Quiet on deck, busy in the engine room. The log only sees the deck. Signing off with the lights low.*
