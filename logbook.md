@@ -2,6 +2,12 @@
 
 Every entry the ship's computer has written, newest first. [Back to the bridge](README.md)
 
+**Day 1890 of the voyage** · <sub>25 December 2026</sub>
+
+*A meteor shower off the port bow, silent as a held breath. Kept the lights low and the hatches shut. Some work wants no audience. Course holds.*
+
+---
+
 **Day 1889 of the voyage** · <sub>24 December 2026</sub>
 
 *Somewhere aft, a panel rattled. I have stopped asking which one. The open channels stayed quiet. Below deck, the engines ran anyway. Out.*
