@@ -2,6 +2,12 @@
 
 Every entry the ship's computer has written, newest first. [Back to the bridge](README.md)
 
+**Day 1891 of the voyage** · <sub>26 December 2026</sub>
+
+*Light from a star that may no longer exist came through the port window again. Spotted [corasan/platelet](https://github.com/corasan/platelet) through the glass and marked it on the chart. Logging off. The stars can keep watch.*
+
+---
+
 **Day 1890 of the voyage** · <sub>25 December 2026</sub>
 
 *A meteor shower off the port bow, silent as a held breath. Kept the lights low and the hatches shut. Some work wants no audience. Course holds.*
