@@ -2,6 +2,12 @@
 
 Every entry the ship's computer has written, newest first. [Back to the bridge](README.md)
 
+**Day 1892 of the voyage** · <sub>27 December 2026</sub>
+
+*Ran the diagnostics twice. Everything is fine, which is its own kind of suspicious. Held position. Not every day is a jump. Closing the book. The pen stays warm.*
+
+---
+
 **Day 1891 of the voyage** · <sub>26 December 2026</sub>
 
 *Light from a star that may no longer exist came through the port window again. Spotted [corasan/platelet](https://github.com/corasan/platelet) through the glass and marked it on the chart. Logging off. The stars can keep watch.*
