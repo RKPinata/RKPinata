@@ -2,6 +2,12 @@
 
 Every entry the ship's computer has written, newest first. [Back to the bridge](README.md)
 
+**Day 1893 of the voyage** · <sub>28 December 2026</sub>
+
+*The coffee ration held. Small mercies. Answered no hails. Fixed three things that were not broken yet. Nothing further. The dark is patient.*
+
+---
+
 **Day 1892 of the voyage** · <sub>27 December 2026</sub>
 
 *Ran the diagnostics twice. Everything is fine, which is its own kind of suspicious. Held position. Not every day is a jump. Closing the book. The pen stays warm.*
