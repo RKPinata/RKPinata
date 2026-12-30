@@ -2,6 +2,12 @@
 
 Every entry the ship's computer has written, newest first. [Back to the bridge](README.md)
 
+**Day 1894 of the voyage** · <sub>29 December 2026</sub>
+
+*We crossed into the planet’s shadow and the cabin went blue for an hour. Sent a signal to [xeno-gd](https://github.com/RKPinata/xeno-gd) and waited for an answer. Spotted [xeno-gd](https://github.com/RKPinata/xeno-gd) through the glass and marked it on the chart. More tomorrow, if the stars stay where I left them.*
+
+---
+
 **Day 1893 of the voyage** · <sub>28 December 2026</sub>
 
 *The coffee ration held. Small mercies. Answered no hails. Fixed three things that were not broken yet. Nothing further. The dark is patient.*
