@@ -2,6 +2,12 @@
 
 Every entry the ship's computer has written, newest first. [Back to the bridge](README.md)
 
+**Day 1897 of the voyage** · <sub>1 January 2027</sub>
+
+*The old map still shows a coastline here. I keep it pinned up anyway. Rebuilt half of [danish-site-v2](https://github.com/RKPinata/danish-site-v2), 22 commits in all, and it still flies. Sent two signals to [danish-site-v2](https://github.com/RKPinata/danish-site-v2) and waited for answers. Sent a signal to [xeno-gd](https://github.com/RKPinata/xeno-gd) and waited for an answer. End of entry.*
+
+---
+
 **Day 1896 of the voyage** · <sub>31 December 2026</sub>
 
 *Frost on the inside of the viewport this morning. I drew a door in it. Rebuilt half of [xeno-gd](https://github.com/RKPinata/xeno-gd), 38 commits in all, and it still flies. Sent 18 signals to [xeno-gd](https://github.com/RKPinata/xeno-gd) and waited for answers. Fuel enough. Faith enough. Goodnight.*
